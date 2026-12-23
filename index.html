@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js?v=2" defer></script>
+    <script src="script.js?v=3" defer></script>
   </head>
   <body>
     <div class="ambient ambient-one" aria-hidden="true"></div>
@@ -19,7 +19,7 @@
       <div class="opening-content">
         <p class="eyebrow"><span class="eyebrow-line"></span> a little something for you <span class="eyebrow-line"></span></p>
         <h1 id="opening-title">A note for <em>Krizia.</em></h1>
-        <p class="opening-copy">Tap the envelope to open your letter.</p>
+        <p class="opening-copy">Opening your letter with a little music.</p>
         <button class="envelope-button" id="open-envelope" type="button" aria-label="Open your letter">
           <span class="envelope-letter" aria-hidden="true">
             <span>For Krizia</span>
@@ -30,7 +30,7 @@
           <span class="envelope-flap" aria-hidden="true"></span>
           <span class="envelope-seal" aria-hidden="true">♡</span>
         </button>
-        <p class="opening-hint" id="opening-hint" role="status" aria-live="polite">Music is optional. Tap the envelope to open your letter.</p>
+        <p class="opening-hint" id="opening-hint" role="status" aria-live="polite">Your browser may need a tap to start the music.</p>
       </div>
     </section>
     <main class="page-shell" id="page-content" inert>
@@ -123,7 +123,7 @@
         <span id="file-label">Choose an audio file</span>
         <input id="audio-file" type="file" accept="audio/*">
       </label>
-      <audio id="audio-player" controls hidden></audio>
+      <audio id="audio-player" controls autoplay preload="auto" hidden></audio>
       <p class="music-note" id="music-note" role="status" aria-live="polite">Your selection stays on this device and isn’t uploaded.</p>
     </aside>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>

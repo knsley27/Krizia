@@ -24,6 +24,9 @@ letterDate.textContent = new Intl.DateTimeFormat(undefined, {
   year: "numeric",
 }).format(new Date());
 
+audioPlayer.src = "Perfect%20(Instrumental)%20-%20Ed%20Sheeran.mp3";
+audioPlayer.load();
+
 audioPlayer.addEventListener("canplay", () => {
   hasAvailableTrack = true;
   if (!selectedAudioUrl && !openingScreen.hidden) startMusic();
@@ -69,8 +72,8 @@ audioPlayer.addEventListener("error", () => {
   if (selectedAudioUrl) {
     musicNote.textContent = "This audio file couldn’t be played. Try choosing another audio file.";
   } else {
-    musicNote.textContent = "No music file is included. Choose a licensed track from your device if you want music.";
-    openingHint.textContent = "The song isn't included here. You can still open the letter; music is optional.";
+    musicNote.textContent = "The song couldn't load. Choose the licensed track from your device to play it.";
+    openingHint.textContent = "The song couldn't load. Tap the envelope to open your letter.";
   }
 });
 
