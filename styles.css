@@ -280,21 +280,12 @@ h1 em, .question-card h2 em { color: var(--rose); font-weight: 500; }
 
 .letter-content p { margin-bottom: 22px; }
 .letter-content p:last-child { margin-bottom: 0; }
-.letter-content .salutation { color: var(--ink); font-size: 23px; font-weight: 600; }
 .letter-content .pull-quote {
   margin: 27px 0;
   color: var(--rose);
   font-size: 23px;
   font-style: italic;
   text-align: center;
-}
-
-.letter-content .emphasis {
-  margin: 25px 0 10px;
-  color: var(--rose-dark);
-  font-size: 22px;
-  font-style: italic;
-  font-weight: 600;
 }
 
 .letter-content .sign-off { margin-top: 28px; color: var(--ink); }
