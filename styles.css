@@ -278,7 +278,8 @@ h1 em, .question-card h2 em { color: var(--rose); font-weight: 500; }
   line-height: 1.9;
 }
 
-.letter-content p { margin-bottom: 17px; }
+.letter-content p { margin-bottom: 22px; }
+.letter-content p:last-child { margin-bottom: 0; }
 .letter-content .salutation { color: var(--ink); font-size: 23px; font-weight: 600; }
 .letter-content .pull-quote {
   margin: 27px 0;
@@ -494,6 +495,7 @@ h1 em, .question-card h2 em { color: var(--rose); font-weight: 500; }
   .intro { padding: 52px 0 30px; }
   .letter { padding: 30px 23px 23px; }
   .letter-content { font-size: 14px; line-height: 1.82; }
+  .letter-content p { margin-bottom: 19px; }
   .decoration-left { left: -14px; top: -21px; font-size: 22px; }
   .decoration-right { right: -10px; bottom: -19px; font-size: 26px; }
   .page-button, .back-button { padding: 0 13px; font-size: 11px; }
