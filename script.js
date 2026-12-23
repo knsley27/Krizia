@@ -72,8 +72,8 @@ audioPlayer.addEventListener("error", () => {
   if (selectedAudioUrl) {
     musicNote.textContent = "This audio file couldn’t be played. Try choosing another audio file.";
   } else {
-    musicNote.textContent = "Add perfect-instrumental.mp3 to the folder, or choose a licensed file here.";
-    openingHint.textContent = "Add the instrumental file to this folder before sharing.";
+    musicNote.textContent = "No music file is included. Choose a licensed track from your device if you want music.";
+    openingHint.textContent = "The song isn't included here. You can still open the letter; music is optional.";
   }
 });
 
@@ -95,15 +95,8 @@ document.querySelector("#back-to-letter").addEventListener("click", () => {
 });
 
 openEnvelopeButton.addEventListener("click", () => {
-  if (hasAvailableTrack) {
-    startMusic();
-    return;
-  }
-
-  openingHint.textContent = "Choose your licensed instrumental, and it’ll play as your letter opens.";
-  musicPanel.hidden = false;
-  musicButton.setAttribute("aria-expanded", "true");
-  audioInput.click();
+  startMusic();
+  openLetter();
 });
 
 function openLetter() {
