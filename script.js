@@ -24,9 +24,6 @@ letterDate.textContent = new Intl.DateTimeFormat(undefined, {
   year: "numeric",
 }).format(new Date());
 
-audioPlayer.src = "perfect-instrumental.mp3";
-audioPlayer.load();
-
 audioPlayer.addEventListener("canplay", () => {
   hasAvailableTrack = true;
   if (!selectedAudioUrl && !openingScreen.hidden) startMusic();
