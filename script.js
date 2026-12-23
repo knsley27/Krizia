@@ -17,7 +17,6 @@ const questionPage = document.querySelector("#question-page");
 
 let selectedAudioUrl = null;
 let toastTimeout = null;
-let hasAvailableTrack = false;
 
 letterDate.textContent = new Intl.DateTimeFormat(undefined, {
   month: "long",
@@ -28,7 +27,6 @@ audioPlayer.src = "Perfect%20(Instrumental)%20-%20Ed%20Sheeran.mp3";
 audioPlayer.load();
 
 audioPlayer.addEventListener("canplay", () => {
-  hasAvailableTrack = true;
   if (!selectedAudioUrl && !openingScreen.hidden) startMusic();
 });
 
@@ -60,7 +58,6 @@ audioInput.addEventListener("change", () => {
   if (selectedAudioUrl) URL.revokeObjectURL(selectedAudioUrl);
   selectedAudioUrl = URL.createObjectURL(file);
   audioPlayer.src = selectedAudioUrl;
-  hasAvailableTrack = true;
   audioPlayer.hidden = false;
   fileLabel.textContent = file.name;
   musicNote.textContent = "Ready to play. Your selection stays on this device and isn’t uploaded.";
@@ -68,7 +65,6 @@ audioInput.addEventListener("change", () => {
 });
 
 audioPlayer.addEventListener("error", () => {
-  hasAvailableTrack = false;
   if (selectedAudioUrl) {
     musicNote.textContent = "This audio file couldn’t be played. Try choosing another audio file.";
   } else {
@@ -121,7 +117,6 @@ function showPage(activePage, focusTarget) {
 }
 
 function startMusic() {
-  if (!hasAvailableTrack) return;
   audioPlayer.play().then(() => {
     if (!openingScreen.hidden) openLetter();
   }).catch(() => {
