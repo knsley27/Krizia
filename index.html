@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5eee8">
+    <meta name="description" content="A little something from the heart, for Krizia.">
+    <title>A little something for you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <section class="opening-screen" id="opening-screen" role="dialog" aria-modal="true" aria-labelledby="opening-title">
+      <div class="opening-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> a little something for you <span class="eyebrow-line"></span></p>
+        <h1 id="opening-title">A note for <em>Krizia.</em></h1>
+        <p class="opening-copy">Your letter will open with the music.</p>
+        <button class="envelope-button" id="open-envelope" type="button" aria-label="Open your letter">
+          <span class="envelope-letter" aria-hidden="true">
+            <span>For Krizia</span>
+            <span class="envelope-letter-heart">♡</span>
+          </span>
+          <span class="envelope-back" aria-hidden="true"></span>
+          <span class="envelope-front" aria-hidden="true"></span>
+          <span class="envelope-flap" aria-hidden="true"></span>
+          <span class="envelope-seal" aria-hidden="true">♡</span>
+        </button>
+        <p class="opening-hint" id="opening-hint" role="status" aria-live="polite">Add perfect-instrumental.mp3 to this folder. Your browser may need a tap to start music.</p>
+      </div>
+    </section>
+    <main class="page-shell" id="page-content" inert>
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="A little something for you, home">
+          <span class="wordmark-heart" aria-hidden="true">♡</span>
+          <span>a little something</span>
+        </a>
+        <button class="music-button" id="music-button" type="button" aria-expanded="false" aria-controls="music-panel">
+          <span aria-hidden="true">♫</span>
+          <span>Our song</span>
+        </button>
+      </header>
+
+      <section class="page-step" id="letter-page" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> a note from the heart <span class="eyebrow-line"></span></p>
+          <h1 id="page-title" tabindex="-1">For you, <em>Krizia.</em></h1>
+          <p class="intro-copy">There’s something I’ve been wanting to ask you.</p>
+        </div>
+
+        <section class="letter-wrap" aria-label="A personal letter">
+          <div class="letter-decoration decoration-left" aria-hidden="true">✳</div>
+          <article class="letter" id="letter">
+            <div class="letter-top">
+              <span class="letter-label">JUST BETWEEN US</span>
+              <span class="letter-date" id="letter-date"></span>
+            </div>
+            <div class="letter-content" id="letter-content">
+              <p><span class="salutation">hi, baby.</span> I just want to ask you something. I know this is not the proper way to ask this, but for now, I'll ask you muna. I'll do it properly when we see each other.</p>
+              <p>I know that we didn't have a good start to this relationship that we're having right now, pero I can see the effort coming from both of us. kahit na ganito pa lang tayo kababaw, we're already having problems. but it doesn't mean that my love for you will change. I know that ldr is so risky, but at least we're trying to make things work out. and thank you, because I know that in this relationship, hindi lang ako yung nag e-effort.</p>
+              <p>I'm sorry if sometimes I make things difficult for you, but I'm trying to learn how to love you. I'm not vocal sometimes, but I'm trying as well. I can see the potential between us. siguro, hindi lang natin siya nadadaan sa maayos na usapan.</p>
+              <p>"ano ba tayo?" is a hard question for both of us because we're both confused about what we have right now. lalo na ikaw, na first time mo pa lang pumasok sa ganitong situation. but I can see naman that you're trying.</p>
+              <p>kaya I wanted to ask you if I can court you. not because nagmamadali ako, but because I want to assure you na I'm serious about having a relationship with you. I don't want you to be confused about what we have right now. I know courting is not a simple thing, but I will prove to you na seryoso ako sa kung anong meron sa atin.</p>
+              <p><span class="emphasis">gusto kita, krizia.</span> I know na hindi pa ganoon kalalim yung pagmamahal ko sa'yo, pero mahal kita. I believe that love evolves as time goes by. I want you to trust me and believe in me. I want you to feel understood and loved because you deserve everything in this world. I'll do my best to become a better person for you, not because I feel obligated to, but because it's something I genuinely want to do.</p>
+              <p>I honestly don't know how to put into words how grateful I am to have you in my life.</p>
+            </div>
+            <div class="letter-bottom">
+              <span>made with care</span>
+              <span class="tiny-heart" aria-hidden="true">♥</span>
+            </div>
+          </article>
+          <div class="letter-decoration decoration-right" aria-hidden="true">♡</div>
+        </section>
+        <div class="page-navigation page-navigation-next">
+          <span class="page-count">page 1 of 2</span>
+          <button class="page-button next-button" id="next-page" type="button">Next: the question <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="page-step question-page" id="question-page" hidden aria-labelledby="question-title">
+        <div class="page-navigation page-navigation-back">
+          <button class="back-button" id="back-to-letter" type="button"><span aria-hidden="true">←</span> Back to the letter</button>
+          <span class="page-count">page 2 of 2</span>
+        </div>
+        <section class="question-card" aria-labelledby="question-title">
+          <p class="question-kicker">so, here goes...</p>
+          <h2 id="question-title" tabindex="-1">krizia mae quilantang, can I court you?</h2>
+          <p class="question-note">No pressure, okay? I want to hear what feels right for you.</p>
+          <div class="response-actions" id="response-actions">
+            <button class="response-button yes-button" id="yes-button" type="button">
+              <span aria-hidden="true">♡</span> Yes, you can
+            </button>
+            <button class="response-button time-button" id="time-button" type="button">
+              I need a little time
+            </button>
+          </div>
+          <p class="response-message" id="response-message" role="status" aria-live="polite"></p>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <span>one question, asked with love</span>
+        <span aria-hidden="true">✦</span>
+        <span>take all the time you need</span>
+      </footer>
+    </main>
+
+    <aside class="music-panel" id="music-panel" hidden aria-label="Music player">
+      <div class="music-panel-heading">
+        <div>
+          <p class="music-kicker">SET THE MOOD</p>
+          <h2>Our song</h2>
+        </div>
+        <button class="close-music" id="close-music" type="button" aria-label="Close music panel">×</button>
+      </div>
+      <p class="music-description">Add a licensed instrumental named <strong>perfect-instrumental.mp3</strong> beside this page, or choose an audio file from your device.</p>
+      <label class="file-picker" for="audio-file">
+        <span aria-hidden="true">♫</span>
+        <span id="file-label">Choose an audio file</span>
+        <input id="audio-file" type="file" accept="audio/*">
+      </label>
+      <audio id="audio-player" controls autoplay preload="auto" hidden></audio>
+      <p class="music-note" id="music-note" role="status" aria-live="polite">Your selection stays on this device and isn’t uploaded.</p>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
